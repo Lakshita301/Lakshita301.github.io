@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lakshita Negi | AI/ML & Systems Engineer</title>
+  <meta name="description" content="Portfolio of Lakshita Negi: AI research, model security, federated learning and distributed systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">LN<span>.</span></a>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">◐</button>
+      <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot"></span>Open to internships &amp; research</p>
+        <h1>Hi, I’m <span class="grad">Lakshita Negi</span></h1>
+        <p class="role">I build <span id="typed"></span><span class="caret"></span></p>
+        <p class="tagline">
+          CS undergraduate working on <strong>secure, privacy-preserving AI</strong>
+          and <strong>distributed systems</strong>.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="assets/Lakshita_Negi_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/Lakshita301" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/lakshita-negi" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:lakshitanegi0901@gmail.com">Email</a>
+        </div>
+        <div class="stats">
+          <div><b>6</b><span>Projects built</span></div>
+          <div><b>3</b><span>Hackathon results</span></div>
+          <div><b>~67%</b><span>Attacker advantage cut</span></div>
+        </div>
+      </div>
+
+      <div class="avatar-wrap reveal">
+        <img class="avatar" src="assets/profile.jpeg" alt="Portrait of Lakshita Negi" />
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="reveal">About</h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>
+            I’m a B.Tech Computer Science student at PES University (2023–2027) and a
+            recipient of the Distinction Award Scholarship. My work sits at the
+            intersection of <strong>AI model security</strong>, <strong>federated learning</strong>
+            and <strong>backend systems</strong>, from watermarking neural networks to
+            building Kafka-based streaming platforms.
+          </p>
+          <p>
+            This summer I’m an AI Research Intern at C-DAC Bangalore, working on
+            defending AI models against unauthorized use.
+          </p>
+        </div>
+        <div id="skills" class="skills reveal"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="reveal">Experience</h2>
+      <div id="experienceList" class="timeline"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="reveal">Projects</h2>
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <h2 class="reveal">Achievements</h2>
+      <div id="achievementList" class="achievements"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <h2>Let’s talk</h2>
+      <p>Open to research collaborations, internships and interesting problems.</p>
+      <a class="btn primary" href="mailto:lakshitanegi0901@gmail.com">lakshitanegi0901@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Lakshita Negi</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html> 
